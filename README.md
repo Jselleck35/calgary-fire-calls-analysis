@@ -40,9 +40,9 @@ A self-directed statistical analysis of Calgary Fire Department emergency respon
   | July 2, 2021 | 204% | Storm |
   | June 14, 2022 | 194% | Flood risk |
   | January 15, 2024 | 184% | Cold snap |
-  | January 1, 2018 | — | New Year's Day |
+  | January 1, 2018 | 180% | New Year's Day |
 
-- **Regression:** trend + month + weekday explains about **60% of daily variation (R² = 0.595)**, with a trend of roughly **+11.7 calls per day per year**. Modelling year as a factor instead of a linear trend raises R² to 0.674.
+- **Regression:** trend + month + weekday explains about **60% of daily variation (R² = 0.595)**, with a trend of roughly **+11.7 calls per day per year**. Modelling year as a factor instead of a linear trend raises R² to 0.686.
 
 ## Lessons learned and limitations
 
