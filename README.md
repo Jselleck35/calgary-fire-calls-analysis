@@ -2,6 +2,8 @@
 
 A self-directed statistical analysis of Calgary Fire Department emergency response calls, using City of Calgary open data and IBM SPSS Statistics.
 
+**Interactive dashboard:** [Calgary Fire Calls and Station Coverage on Tableau Public](https://public.tableau.com/app/profile/justin.selleck/viz/CalgaryFireCallsandStationCoverage/Dashboard1)
+
 ## Questions
 
 1. How has call volume changed over time, and is the growth broad-based or driven by a few incident types?
@@ -46,7 +48,7 @@ A self-directed statistical analysis of Calgary Fire Department emergency respon
 
 ## Lessons learned and limitations
 
-- **Aggregate into a new dataset.** Adding aggregated variables to the active dataset duplicated rows and inflated N about sevenfold. After fixing it, each weekday had N = 522 and the regression had 3,652 residual degrees of freedom.
+- **Aggregate into a new dataset.** Adding aggregated variables to the active dataset duplicated rows and inflated N about sevenfold. After fixing it, the daily dataset had one row per day: 3,653 days, or 522 per weekday.
 - **Missing zero days.** The source has no rows for days with zero calls of a given type, so averages for rare types are inflated unless zeros are filled in. For example, Severe Weather averages about 0.23 calls per day, not 2.04.
 - **Collinearity.** Year as a factor and a linear trend can't go in the same model, so I ran them as two separate models.
 - Call counts reflect demand for service, not incident severity or response performance.
@@ -58,6 +60,7 @@ A self-directed statistical analysis of Calgary Fire Department emergency respon
 | `data/Fire_Emergency_Response_Calls.csv` | Source data from the City of Calgary Open Data Portal |
 | `syntax/fire_calls_analysis.sps` | SPSS syntax for data preparation and every analysis |
 | `output/fire_calls_output.pdf` | Exported SPSS output |
+| `tableau/` | Tableau-ready data: daily calls by incident type (zero days filled), community coverage GeoJSON, fire station locations |
 | `README.md` | This summary |
 
 To reproduce the results, update the file paths at the top and bottom of the syntax file to match your folder, then run the whole file in SPSS.
@@ -72,4 +75,4 @@ The data is published by the City of Calgary under the Open Government Licence â
 
 ## Tools
 
-IBM SPSS Statistics, City of Calgary Open Data
+IBM SPSS Statistics, Tableau Public, City of Calgary Open Data
